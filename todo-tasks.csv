@@ -1,0 +1,15 @@
+﻿id,text,status,priority,deadline,remind,reminded,note
+1001,Submit quarterly expense report,todo,high,2026-12-10T17:00,60,false,"Attach all receipts, including the taxi ones."
+1002,Prepare slides for Monday team meeting,progress,high,2026-12-13T09:00,1440,false,"Sections: roadmap, risks, budget."
+1003,Renew car insurance,todo,high,2026-12-09T12:00,0,true,Overdue - call the agent first thing.
+1004,Buy groceries,todo,medium,2026-12-10T19:30,30,false,"Milk, eggs, bread, coffee"
+1005,Book dentist appointment,todo,medium,,,false,
+1006,Review pull request from Sam,progress,medium,2026-12-11T14:00,15,false,"Focus on the auth changes; skip the formatting diffs."
+1007,Call mom,todo,low,2026-12-12T18:00,0,false,Ask about holiday plans.
+1008,Organize photo library,todo,low,,,false,"Low urgency, do when time allows."
+1009,Water the plants,todo,low,2026-12-10T21:00,5,false,
+1010,Write project README,progress,medium,2026-12-15T12:00,1440,false,"Include setup steps,
+usage examples and a screenshot."
+1011,Pay electricity bill,done,high,2026-12-08T23:59,60,true,Paid online - confirmation #48213.
+1012,Send birthday gift to Alex,done,medium,2026-12-05T10:00,0,true,
+1013,Back up laptop,done,low,,,false,Used external drive.
