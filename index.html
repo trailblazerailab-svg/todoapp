@@ -11,7 +11,7 @@
   * { box-sizing: border-box; }
   body {
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    background: #f97316;
+    background: linear-gradient(160deg, #eef5f9 0%, #d7e6ee 55%, #c4d9e5 100%) fixed;
     color: #1f2937;
     margin: 0;
     padding: 2rem 1rem;
@@ -21,7 +21,8 @@
     margin: 0 auto;
     background: #fff;
     border-radius: 12px;
-    box-shadow: 0 2px 12px rgba(0,0,0,.08);
+    border: 1px solid #c9dbe6;
+    box-shadow: 0 4px 24px rgba(30,70,100,.12);
     padding: 1.5rem;
   }
   h1 { margin: 0 0 1rem; font-size: 1.5rem; }
@@ -102,7 +103,8 @@
 
   /* Header + light/dark slider switch */
   .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
-  .top h1 { margin: 0; color: #facc15; text-shadow: 0 1px 2px rgba(0,0,0,.65), 0 0 1px #000; }
+  .top h1 { margin: 0; color: #0f2a43; font-weight: 650; letter-spacing: -.01em; }
+  html[data-theme="dark"] .top h1 { color: #e2eef6; }
   .theme-switch { display: flex; align-items: center; gap: .5rem; font-size: .85rem; color: #6b7280; cursor: pointer; user-select: none; }
   .theme-switch input { position: absolute; opacity: 0; width: 0; height: 0; }
   .slider {
@@ -120,7 +122,8 @@
 
   /* Dark theme */
   html[data-theme="dark"] body { background: #0f172a; color: #e5e7eb; }
-  html[data-theme="dark"] .app { background: #1e293b; box-shadow: 0 2px 12px rgba(0,0,0,.5); }
+  html[data-theme="dark"] body { background: linear-gradient(160deg, #0f172a 0%, #12202f 100%) fixed; }
+  html[data-theme="dark"] .app { background: #1e293b; border-color: #334155; box-shadow: 0 2px 12px rgba(0,0,0,.5); }
   html[data-theme="dark"] h2 { color: #94a3b8; border-bottom-color: #334155; }
   html[data-theme="dark"] li { border-bottom-color: #334155; }
   html[data-theme="dark"] li.done .text { color: #64748b; }

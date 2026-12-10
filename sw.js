@@ -3,7 +3,7 @@
  * without a push server, so reminders here are best effort (timer while alive, Periodic
  * Background Sync where supported). Missed reminders always fire when the page is next opened.
  * Stored task text is only ever passed to showNotification, never injected anywhere else. */
-const CACHE = "todo-shell-v2";   // bump on every shell change
+const CACHE = "todo-shell-v3";   // bump on every shell change
 const SHELL = ["./", "index.html", "manifest.json", "icon.svg", "icon-maskable.svg"];
 
 self.addEventListener("install", e => {
