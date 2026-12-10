@@ -28,7 +28,7 @@ A to-do app with no framework, build step, package manager, test suite or linter
 
 - `localStorage`: `todo-items-v1` (items), `todo-sort-v1`, `todo-view-v1`, `todo-theme-v1`. Search text and filters are not persisted.
 - IndexedDB database `todo-app` (version 1), object store `kv`, keys: `fileHandle` (linked CSV), `backupDir` (backup folder handle), `snapshots` (max `BACKUP_KEEP` = 10, newest first), `reminders` (`[{id, text, at, notified}]`, shared with `sw.js`). Do not add stores or bump the DB version without updating both `index.html` and `sw.js`.
-- Service worker cache name `todo-shell-v1` in `sw.js`: bump it whenever a shell file (`index.html`, manifest, icons) changes, or users keep the old copy. Shell requests are cache-first with a background refresh.
+- Service worker cache name `todo-shell-v2` in `sw.js`: bump it whenever a shell file (`index.html`, manifest, icons) changes, or users keep the old copy. Shell requests are cache-first with a background refresh.
 
 ## Safety rules
 
@@ -41,5 +41,5 @@ A to-do app with no framework, build step, package manager, test suite or linter
 No automated tests. Follow the per-feature test lists and the final regression checklist in `PLAN.md`.
 
 1. From `file://`: open `index.html`. Expect no console errors and a status line saying install/offline need http.
-2. From localhost: `powershell -ExecutionPolicy Bypass -File serve.ps1`, open `http://localhost:8080`. In DevTools Application, check the manifest, the service worker, the `todo-shell-v1` cache, offline reload, and the `todo-app` IndexedDB.
+2. From localhost: `powershell -ExecutionPolicy Bypass -File serve.ps1`, open `http://localhost:8080`. In DevTools Application, check the manifest, the service worker, the `todo-shell-v2` cache, offline reload, and the `todo-app` IndexedDB.
 3. Check light and dark themes, List/Board/Today, all three sort modes, CSV export/import round trip, and the Backups panel. Storage differs between `file://` and each localhost port.
